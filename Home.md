@@ -1,1 +1,1 @@
-Some notes about managing the system.
+Some notes about managing my NixOS systems.
